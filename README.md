@@ -1,19 +1,21 @@
 # DIKWP HumanContinuity Studio OS
 
-**A practical, personalized operating system for preserving and expanding human agency, purpose, memory sovereignty, relationships, and economic relevance in the age of agentic and affective AI.**
+Created by Yucong Duan (段玉聪).
 
-中文定位：**DIKWP 人类连续性与 AI 变革个体应对系统**。
+A practical, personalized operating system for preserving and expanding human agency, purpose, memory sovereignty, relationships, and economic relevance in the age of agentic and affective AI.
+
+中文定位：DIKWP 人类连续性与 AI 变革个体应对系统。
 
 ## The Core Breakthrough
 
 The system does not wait for a final answer to whether AI has subjective consciousness. It separates two questions:
 
-1. **Ontological question:** Does the system have subjective experience?
-2. **Operational question:** Do self-description, long memory, tool action, affective language, and autonomous planning already change a person's work, decisions, identity, relationships, and future options?
+1. Ontological question: Does the system have subjective experience?
+2. Operational question: Do self-description, long memory, tool action, affective language, and autonomous planning already change a person's work, decisions, identity, relationships, and future options?
 
 The first remains an open residual. The second is already actionable.
 
-HumanContinuity uses a **consciousness-agnostic, impact-sensitive** method. It treats functional effects as real without turning them into metaphysical certainty.
+HumanContinuity uses a consciousness-agnostic, impact-sensitive method. It treats functional effects as real without turning them into metaphysical certainty.
 
 ## What It Produces
 
@@ -73,7 +75,7 @@ R / Reliability Evidence, residuals, kill conditions, recovery, and action bound
 
 ## Safety and Governance Boundary
 
-This system is for voluntary personal development, mentoring, education, and portfolio planning. It is **not** a psychological diagnostic tool, IQ test, hiring screen, admissions tool, credit score, insurance score, medical device, or guarantee of employment or income.
+This system is for voluntary personal development, mentoring, education, and portfolio planning. It is not a psychological diagnostic tool, IQ test, hiring screen, admissions tool, credit score, insurance score, medical device, or guarantee of employment or income.
 
 It must not be used for:
 
